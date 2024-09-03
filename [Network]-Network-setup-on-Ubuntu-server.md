@@ -1,4 +1,9 @@
 # Network setup of Ubuntu Server
+Sources:
+ - https://netplan.readthedocs.io/en/latest/examples/ 
+ - https://askubuntu.com/questions/1243500/linux-ubuntu-server-20-04-lts-network-unreachable
+ - https://askubuntu.com/questions/953263/ubuntu-server-not-accepting-ssh-connection
+
 Ubuntu server might have been wrongly configured, if both wireless and ethernet is configured to access and configured.
 
 ## Ethernet is not accessing (ETH down)
